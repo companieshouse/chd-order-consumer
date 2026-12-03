@@ -29,7 +29,7 @@
         <spring-boot-dependencies.version>4.1.1</spring-boot-dependencies.version>
         <spring-boot-maven-plugin.version>4.1.1</spring-boot-maven-plugin.version>
 
-        <ch-dependency-bom.version>0.1.33</ch-dependency-bom.version>
+        <ch-dependency-bom.version>0.1.42</ch-dependency-bom.version>
 
         <opentelemetry.version>2.31.1</opentelemetry.version>
 
